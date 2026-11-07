@@ -108,8 +108,11 @@ function useOutsideClickExit(onRequestExit) {
       if (target.closest?.("[data-crop-toolbar-safe]")) return;
       onRequestExit?.();
     }
-    window.addEventListener("mousedown", handlePointerDown, true);
-    return () => window.removeEventListener("mousedown", handlePointerDown, true);
+    // pointerdown, not mousedown: a finger tap on the Konva canvas never
+    // produces the compatibility mousedown, so a tap outside on phones
+    // left the crop box stuck on screen (same fix as TextEditOverlay).
+    window.addEventListener("pointerdown", handlePointerDown, true);
+    return () => window.removeEventListener("pointerdown", handlePointerDown, true);
   }, [onRequestExit]);
 }
 
