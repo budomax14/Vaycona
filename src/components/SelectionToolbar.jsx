@@ -1,5 +1,5 @@
 import React from "react";
-import { ClipboardCopy, ClipboardPaste, Copy, ImagePlus, Lock, MoreHorizontal, Trash2, Unlock } from "lucide-react";
+import { ClipboardCopy, ClipboardPaste, Copy, Crop, ImagePlus, Lock, MoreHorizontal, Trash2, Unlock } from "lucide-react";
 import { contentToScreen } from "../viewport";
 import { useLanguage } from "../languageContext";
 import { TOOLBAR_MENU_STRINGS } from "../i18n/toolbarMenus";
@@ -72,6 +72,7 @@ export default function SelectionToolbar({
   onDelete,
   onToggleLock,
   onOpenShapeFill,
+  onCrop,
   onOpenContextMenu,
   // The canvas frame's CSS scale (App.jsx's displayScale).
   displayScale,
@@ -85,6 +86,7 @@ export default function SelectionToolbar({
   // stays narrow enough to sit over the selection without scrolling.
   const phoneButtons = [
     onOpenShapeFill && { key: "fill", icon: ImagePlus, title: t.shapeFill, onClick: onOpenShapeFill },
+    onCrop && { key: "crop", icon: Crop, title: t.crop, onClick: onCrop },
     { key: "copy", icon: ClipboardCopy, title: t.copy, onClick: onCopy },
     onPaste && { key: "paste", icon: ClipboardPaste, title: t.paste, onClick: onPaste },
     { key: "duplicate", icon: Copy, title: t.duplicate, onClick: onDuplicate },

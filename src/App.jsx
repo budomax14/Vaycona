@@ -3266,6 +3266,14 @@ export default function App({ editorMode = "workspace", templateSession = null }
   }, [unclippedRenderIds]);
   const isSelectionLocked =
     selectedItems.length > 0 && selectedItems.every((item) => isEffectivelyLocked(item, itemsById));
+  // Crop is offered in the selection pill / context menu for a single
+  // unlocked image, or a frame that holds a photo (same rules as
+  // enterCropMode itself).
+  const canCropSelection =
+    selectedItems.length === 1 &&
+    !isEffectivelyLocked(selectedItems[0], itemsById) &&
+    ((selectedItems[0].type === "image" && !!selectedItems[0].assetId) ||
+      (selectedItems[0].type === "frame" && !!selectedItems[0].contentAssetId));
   const selectedBoundsContent = useMemo(() => {
     if (selectedItems.length === 0) return null;
     return unionBounds(selectedItems.map(getItemBounds));
@@ -7595,6 +7603,9 @@ export default function App({ editorMode = "workspace", templateSession = null }
       case "remove-background":
         if (selectedItems.length === 1) removeImageBackground(selectedItems[0].id);
         break;
+      case "crop":
+        if (selectedItems.length === 1) enterCropMode(selectedItems[0].id);
+        break;
       default:
         break;
     }
@@ -9147,6 +9158,7 @@ export default function App({ editorMode = "workspace", templateSession = null }
                       }
                     : undefined
                 }
+                onCrop={canCropSelection ? () => enterCropMode(selectedItems[0].id) : undefined}
                 onOpenContextMenu={
                   hasCoarsePointer && selectedIds.length > 0
                     ? () => handleItemContextMenu(selectedIds[0], { metaKey: false, ctrlKey: false, clientX: 0, clientY: 0 })
@@ -9261,6 +9273,7 @@ export default function App({ editorMode = "workspace", templateSession = null }
                     item={croppingItem}
                     viewport={KONVA_VIEWPORT}
                     scale={scale}
+                    displayScale={displayScale}
                     imageDisplayRect={cropEntrySnapshotRef.current?.itemId === croppingItemId ? cropEntrySnapshotRef.current.imageDisplayRect : null}
                     onLiveChange={(crop) => liveCropChange(croppingItemId, crop)}
                     onBoxLiveChange={(patch) => liveCropBoxChange(croppingItemId, patch)}
@@ -9334,6 +9347,7 @@ export default function App({ editorMode = "workspace", templateSession = null }
                   selectedItems.length === 1 && selectedItems[0].type === "image" && !!selectedItems[0].assetId
                 }
                 isRemovingBackground={selectedItems.length === 1 && removingBackgroundId === selectedItems[0].id}
+                canCrop={canCropSelection}
               />
             )}
           </div>

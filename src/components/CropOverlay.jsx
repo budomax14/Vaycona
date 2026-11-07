@@ -11,9 +11,9 @@ import { FRAME_KINDS } from "../frameKinds";
 const GRID_FADE_DELAY_MS = 500;
 // Corner/edge handle bracket geometry (Apple Photos-style L-brackets
 // instead of plain square dots).
-const HANDLE_ARM = 18;
-const HANDLE_THICKNESS = 3;
-const HANDLE_HIT_SIZE = 28;
+const HANDLE_ARM = 24;
+const HANDLE_THICKNESS = 5;
+const HANDLE_HIT_SIZE = 36;
 const MIN_BOX_SIZE = 20;
 
 // The 8 crop-rectangle handles (corners + edge midpoints). Each declares
@@ -39,8 +39,11 @@ function distance(pointA, pointB) {
 // Renders one handle's visible mark: an L-shaped bracket for corners, a
 // short straight bar for edge midpoints — the recognizable Apple Photos
 // crop-handle silhouette, as opposed to a plain dot/square.
-function HandleMark({ handleDef }) {
+function HandleMark({ handleDef, k = 1 }) {
   const { key } = handleDef;
+  const arm = HANDLE_ARM * k;
+  const thick = HANDLE_THICKNESS * k;
+  const shadow = `0 0 0 ${k}px rgba(0,0,0,0.6), 0 ${k}px ${4 * k}px rgba(0,0,0,0.45)`;
   if (key.length !== 2) {
     // Edge midpoint — single bar, oriented along the edge it sits on.
     const horizontal = key === "t" || key === "b";
@@ -50,12 +53,12 @@ function HandleMark({ handleDef }) {
           position: "absolute",
           left: "50%",
           top: "50%",
-          width: horizontal ? HANDLE_ARM : HANDLE_THICKNESS,
-          height: horizontal ? HANDLE_THICKNESS : HANDLE_ARM,
+          width: horizontal ? arm : thick,
+          height: horizontal ? thick : arm,
           transform: "translate(-50%, -50%)",
           background: "#ffffff",
-          borderRadius: 1.5,
-          boxShadow: "0 0 0 1px rgba(0,0,0,0.5)",
+          borderRadius: thick / 2,
+          boxShadow: shadow,
         }}
       />
     );
@@ -70,12 +73,12 @@ function HandleMark({ handleDef }) {
           position: "absolute",
           left: "50%",
           top: "50%",
-          width: HANDLE_ARM,
-          height: HANDLE_THICKNESS,
+          width: arm,
+          height: thick,
           transform: `translate(${extendsRight ? "0%" : "-100%"}, -50%)`,
           background: "#ffffff",
-          borderRadius: 2,
-          boxShadow: "0 0 0 1px rgba(0,0,0,0.5)",
+          borderRadius: thick / 2,
+          boxShadow: shadow,
         }}
       />
       <div
@@ -83,12 +86,12 @@ function HandleMark({ handleDef }) {
           position: "absolute",
           left: "50%",
           top: "50%",
-          width: HANDLE_THICKNESS,
-          height: HANDLE_ARM,
+          width: thick,
+          height: arm,
           transform: `translate(-50%, ${extendsDown ? "0%" : "-100%"})`,
           background: "#ffffff",
-          borderRadius: 1.5,
-          boxShadow: "0 0 0 1px rgba(0,0,0,0.5)",
+          borderRadius: thick / 2,
+          boxShadow: shadow,
         }}
       />
     </>
@@ -129,14 +132,32 @@ function useGridFade() {
   return { gridVisible, beginGridInteraction, endGridInteraction };
 }
 
-function GridLines({ visible }) {
+// The crop rectangle's outline: a bold white line with a dark halo on both
+// sides so it stays visible over light and dark photos alike. `k` converts
+// on-screen px to canvas-frame units (the frame is CSS-scaled on small
+// screens; see App.jsx's displayScale), so it never thins out on a phone.
+function CropBorder({ k = 1 }) {
+  return (
+    <div
+      style={{
+        position: "absolute",
+        inset: 0,
+        border: `${2.5 * k}px solid #ffffff`,
+        boxShadow: `0 0 0 ${1.5 * k}px rgba(0,0,0,0.7), inset 0 0 0 ${k}px rgba(0,0,0,0.4)`,
+        pointerEvents: "none",
+      }}
+    />
+  );
+}
+
+function GridLines({ visible, k = 1 }) {
   return (
     <div style={{ position: "absolute", inset: 0, pointerEvents: "none", opacity: visible ? 1 : 0, transition: "opacity 0.25s ease" }}>
       {[1 / 3, 2 / 3].map((f) => (
-        <div key={`v-${f}`} style={{ position: "absolute", left: `${f * 100}%`, top: 0, bottom: 0, width: 1, background: "rgba(255,255,255,0.85)" }} />
+        <div key={`v-${f}`} style={{ position: "absolute", left: `${f * 100}%`, top: 0, bottom: 0, width: k, background: "rgba(255,255,255,0.9)", boxShadow: `0 0 ${k}px rgba(0,0,0,0.6)` }} />
       ))}
       {[1 / 3, 2 / 3].map((f) => (
-        <div key={`h-${f}`} style={{ position: "absolute", top: `${f * 100}%`, left: 0, right: 0, height: 1, background: "rgba(255,255,255,0.85)" }} />
+        <div key={`h-${f}`} style={{ position: "absolute", top: `${f * 100}%`, left: 0, right: 0, height: k, background: "rgba(255,255,255,0.9)", boxShadow: `0 0 ${k}px rgba(0,0,0,0.6)` }} />
       ))}
     </div>
   );
@@ -149,7 +170,8 @@ function GridLines({ visible }) {
 // rather than the Apple-style rect crop below (see imageCrop.js's file
 // header for why).
 // ===========================================================================
-function FrameCropOverlay({ item, viewport, scale, onLiveChange, onRequestExit }) {
+function FrameCropOverlay({ item, viewport, scale, displayScale = 1, onLiveChange, onRequestExit }) {
+  const k = 1 / (displayScale || 1);
   useOutsideClickExit(onRequestExit);
   const { gridVisible, beginGridInteraction, endGridInteraction } = useGridFade();
   const { objectUrl } = useAsset(item.contentAssetId);
@@ -289,7 +311,8 @@ function FrameCropOverlay({ item, viewport, scale, onLiveChange, onRequestExit }
             maxWidth: "none",
             maxHeight: "none",
             transform: flipTransform,
-            opacity: 0.25,
+            opacity: 0.9,
+            filter: "brightness(0.4)",
           }}
         />
       </div>
@@ -312,9 +335,9 @@ function FrameCropOverlay({ item, viewport, scale, onLiveChange, onRequestExit }
         />
       </div>
 
-      <GridLines visible={gridVisible} />
+      <GridLines visible={gridVisible} k={k} />
 
-      <div style={{ position: "absolute", inset: 0, border: "1px solid #ffffff", boxShadow: "0 0 0 1px rgba(0,0,0,0.4)", pointerEvents: "none" }} />
+      <CropBorder k={k} />
     </div>
   );
 }
@@ -328,7 +351,8 @@ function FrameCropOverlay({ item, viewport, scale, onLiveChange, onRequestExit }
 // dragged, independently per edge/corner. See imageCrop.js's cropToBox/
 // boxToCrop for the mapping between the two.
 // ===========================================================================
-function ImageCropOverlay({ item, viewport, scale, imageDisplayRect, onLiveChange, onBoxLiveChange, onRequestExit }) {
+function ImageCropOverlay({ item, viewport, scale, displayScale = 1, imageDisplayRect, onLiveChange, onBoxLiveChange, onRequestExit }) {
+  const k = 1 / (displayScale || 1);
   useOutsideClickExit(onRequestExit);
   const { gridVisible, beginGridInteraction, endGridInteraction } = useGridFade();
   const { objectUrl } = useAsset(item.assetId);
@@ -452,7 +476,7 @@ function ImageCropOverlay({ item, viewport, scale, imageDisplayRect, onLiveChang
           src={objectUrl}
           alt=""
           draggable={false}
-          style={{ position: "absolute", left: imgLocalLeft, top: imgLocalTop, width: imgScreenWidth, height: imgScreenHeight, maxWidth: "none", maxHeight: "none", transform: flipTransform, opacity: 0.25 }}
+          style={{ position: "absolute", left: imgLocalLeft, top: imgLocalTop, width: imgScreenWidth, height: imgScreenHeight, maxWidth: "none", maxHeight: "none", transform: flipTransform, opacity: 0.9, filter: "brightness(0.4)" }}
         />
       </div>
 
@@ -466,9 +490,9 @@ function ImageCropOverlay({ item, viewport, scale, imageDisplayRect, onLiveChang
         />
       </div>
 
-      <GridLines visible={gridVisible} />
+      <GridLines visible={gridVisible} k={k} />
 
-      <div style={{ position: "absolute", inset: 0, border: "1px solid #ffffff", boxShadow: "0 0 0 1px rgba(0,0,0,0.4)", pointerEvents: "none" }} />
+      <CropBorder k={k} />
 
       {RESIZE_HANDLES.map((handleDef) => (
         <div
@@ -482,13 +506,13 @@ function ImageCropOverlay({ item, viewport, scale, imageDisplayRect, onLiveChang
             left: handleDef.left * boxScreenWidth,
             top: handleDef.top * boxScreenHeight,
             transform: "translate(-50%, -50%)",
-            width: HANDLE_HIT_SIZE,
-            height: HANDLE_HIT_SIZE,
+            width: HANDLE_HIT_SIZE * k,
+            height: HANDLE_HIT_SIZE * k,
             cursor: handleDef.cursor,
             touchAction: "none",
           }}
         >
-          <HandleMark handleDef={handleDef} />
+          <HandleMark handleDef={handleDef} k={k} />
         </div>
       ))}
     </div>

@@ -1,7 +1,6 @@
 import React from "react";
 import {
   Blocks,
-  Camera,
   Files,
   Folder,
   Images,
@@ -35,7 +34,6 @@ export const SECTIONS = [
   { key: "icons", label: "Icons", icon: Sticker },
   { key: "brush", label: "Brush", icon: Paintbrush },
   { key: "tools", label: "Tools", icon: Wrench },
-  { key: "photos", label: "Photos", icon: Camera },
   { key: "layers", label: "Layers", icon: LayersIcon },
   { key: "pages", label: "Pages", icon: Files },
   { key: "brand", label: "Brand Assets", icon: Sparkles },

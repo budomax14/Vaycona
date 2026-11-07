@@ -13,6 +13,7 @@ import {
   Unlock,
   Eraser,
   Loader2,
+  Crop,
 } from "lucide-react";
 import { clampPositionToViewport } from "./clampToViewport";
 import { useLanguage } from "./languageContext";
@@ -27,6 +28,7 @@ export default function ContextMenu({
   isLocked,
   canRemoveBackground,
   isRemovingBackground,
+  canCrop,
 }) {
   const menuRef = useRef(null);
   const { language } = useLanguage();
@@ -42,9 +44,10 @@ export default function ContextMenu({
       { key: "bring-forward", label: t.bringForward, icon: ChevronUp, needsSelection: true },
       { key: "send-backward", label: t.sendBackward, icon: ChevronDown, needsSelection: true },
       { key: "send-to-back", label: t.sendToBack, icon: ArrowDownToLine, needsSelection: true },
+      ...(canCrop || canRemoveBackground ? [{ key: "divider3" }] : []),
+      ...(canCrop ? [{ key: "crop", label: t.crop, icon: Crop, needsSelection: true }] : []),
       ...(canRemoveBackground
         ? [
-            { key: "divider3" },
             {
               key: "remove-background",
               label: isRemovingBackground ? t.removingBackground : t.removeBackground,
@@ -64,7 +67,7 @@ export default function ContextMenu({
       },
       { key: "delete", label: t.delete, icon: Trash2, needsSelection: true, danger: true },
     ],
-    [isLocked, canRemoveBackground, isRemovingBackground, t]
+    [isLocked, canRemoveBackground, isRemovingBackground, canCrop, t]
   );
 
   useEffect(() => {

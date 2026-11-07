@@ -133,6 +133,7 @@ export const TOOLBAR_MENU_STRINGS = {
     },
     selectionToolbar: {
       shapeFill: "Shape fill",
+      crop: "Crop",
       copy: "Copy (Cmd/Ctrl+C)",
       paste: "Paste (Cmd/Ctrl+V)",
       duplicate: "Duplicate",
@@ -272,6 +273,7 @@ export const TOOLBAR_MENU_STRINGS = {
     },
     selectionToolbar: {
       shapeFill: "Remplissage de forme",
+      crop: "Recadrer",
       copy: "Copier (Cmd/Ctrl+C)",
       paste: "Coller (Cmd/Ctrl+V)",
       duplicate: "Dupliquer",
