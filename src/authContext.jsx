@@ -9,6 +9,7 @@ import {
   OAuthProvider,
   signOut as firebaseSignOut,
   sendPasswordResetEmail,
+  sendEmailVerification,
   signInAnonymously,
 } from "firebase/auth";
 import { httpsCallable } from "firebase/functions";
@@ -68,7 +69,13 @@ export function AuthProvider({ children }) {
     isGuest,
     continueAsGuest: () => signInAnonymously(auth),
     signIn: (email, password) => signInWithEmailAndPassword(auth, email, password),
-    signUp: (email, password) => createUserWithEmailAndPassword(auth, email, password),
+    // Firebase drops an unverified password when the same email later signs
+    // in with Google, so new accounts get a verification email right away.
+    signUp: async (email, password) => {
+      const credential = await createUserWithEmailAndPassword(auth, email, password);
+      sendEmailVerification(credential.user).catch((err) => console.error("Verification email failed:", err?.code, err));
+      return credential;
+    },
     signInWithGoogle: () =>
       isMobileApp ? signInWithGoogleNatively() : signInWithPopup(auth, new GoogleAuthProvider()),
     signInWithApple: signInWithAppleNatively,

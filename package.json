@@ -18,7 +18,7 @@
     "mobile:sync": "vite build && cap sync",
     "ios": "npm run mobile:sync && cap open ios",
     "android": "npm run mobile:sync && cap open android",
-    "ios:release": "npm run mobile:sync && xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination generic/platform=iOS -archivePath release/ios/Vaycona.xcarchive CODE_SIGNING_ALLOWED=NO archive && xcodebuild -exportArchive -archivePath release/ios/Vaycona.xcarchive -exportPath release/ios -exportOptionsPlist ios/ExportOptions.plist -allowProvisioningUpdates"
+    "ios:release": "npm run mobile:sync && xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination generic/platform=iOS -archivePath release/ios/Vaycona.xcarchive CODE_SIGNING_ALLOWED=NO archive && codesign --force --sign - --entitlements ios/App/App/App.entitlements release/ios/Vaycona.xcarchive/Products/Applications/App.app && xcodebuild -exportArchive -archivePath release/ios/Vaycona.xcarchive -exportPath release/ios -exportOptionsPlist ios/ExportOptions.plist -allowProvisioningUpdates"
   },
   "build": {
     "appId": "com.vaycona.app",
