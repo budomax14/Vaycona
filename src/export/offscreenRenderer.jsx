@@ -100,6 +100,9 @@ function countExpectedImageNodes(page, items, availableAssetIds) {
     // data/series are empty, so unlike image/frame there's no asset-
     // availability precondition to check here.
     if (item.type === "chart") return true;
+    // ElementNode mounts its KonvaImage once the element's SVG has been
+    // fetched + rasterized; an element with no source never will.
+    if (item.type === "element") return !!item.src;
     return false;
   }).length;
 }

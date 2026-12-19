@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Book, BookOpen, FileText, LogOut, Plus, Search, Settings, Tag, Trash2, User, X } from "lucide-react";
-import TemplateMiniPreview from "./TemplateMiniPreview";
+import TemplateMiniPreview, { TemplateElementOverlay } from "./TemplateMiniPreview";
 import { PAGE_SIZE_PRESETS, UNITS, getUnit, orientationOf } from "../pageSizes";
 import { useLanguage } from "../languageContext";
 import ThemeToggle from "./ThemeToggle";
@@ -289,9 +289,12 @@ export default function HomePage({ templates, onSelectTemplate, onCreateBlank, o
                   onClick={() => onSelectTemplate(template.id)}
                   aria-label={`Preview ${template.name}, ${toUnit(template.pageWidth, customUnit)} by ${toUnit(template.pageHeight, customUnit)} ${getUnit(customUnit).label}`}
                 >
-                  <div className="aspect-square w-full bg-gray-50">
+                  <div className="relative aspect-square w-full bg-gray-50">
                     {template.thumbnail ? (
-                      <img src={template.thumbnail} alt="" className="h-full w-full object-cover" />
+                      <>
+                        <img src={template.thumbnail} alt="" className="h-full w-full object-cover" />
+                        <TemplateElementOverlay page={template.previewSnapshot?.page} items={template.previewSnapshot?.items} />
+                      </>
                     ) : (
                       <TemplateMiniPreview
                         page={template.previewSnapshot?.page || { id: "x", width: template.pageWidth || 1, height: template.pageHeight || 1, background: "#fff" }}

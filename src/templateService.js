@@ -56,7 +56,7 @@ async function syncTemplateAssetsToCloud(template) {
 const TEMPLATE_DB_NAME = scoped("personal-canva-templates-v1");
 const TEMPLATE_STORE = "templates";
 export const TEMPLATE_FORMAT_VERSION = 1;
-export const BUILT_IN_SEED_VERSION = 4; // v3: migrates built-in ids to the stable `builtin-${builtInKey}` form (see seedBuiltInTemplatesOnce); v4: adds the Greeting Cards set
+export const BUILT_IN_SEED_VERSION = 5; // v3: migrates built-in ids to the stable `builtin-${builtInKey}` form (see seedBuiltInTemplatesOnce); v4: adds the Greeting Cards set; v5: refreshes built-ins with Business Essentials design elements (templateDecor.js)
 const SEED_FLAG_KEY = scoped("personal-canva-templates-seed-v1");
 const RECENT_TEMPLATES_KEY = scoped("personal-canva-recent-templates-v1");
 export const MAX_RECENT_TEMPLATES = 15;
@@ -157,6 +157,12 @@ const PREVIEW_ITEM_FIELDS = [
   "align",
   "shapeKind",
   "cornerRadius",
+  // Library design elements (type:"element") — enough for
+  // TemplateMiniPreview to draw the recolored/flipped artwork.
+  "src",
+  "colorMap",
+  "flipX",
+  "flipY",
 ];
 
 // `data` shape differs by kind: "project" has `pages`/`items`, "page" has
@@ -173,7 +179,9 @@ function buildPreviewSnapshot(data) {
   if (!page) return null;
   const items = (data.items || [])
     .filter((it) => !isMultiPage || it.pageId === page.id)
-    .slice(0, 15)
+    // First 15 objects, plus every design element (cheap, and the card
+    // overlay needs them even when they sit later in the stack).
+    .filter((it, index) => index < 15 || it.type === "element")
     // pageId is force-set to the (possibly synthetic, for a section)
     // preview page's own id — TemplateMiniPreview.jsx filters items by
     // `it.pageId === page.id`, and a section's items still carry their
@@ -629,6 +637,33 @@ async function seedBuiltInTemplatesOnce() {
     // eslint-disable-next-line no-await-in-loop
     await withStore("readwrite", (store) => store.put(migrated));
     existingByKey.set(key, migrated);
+  }
+
+  // v5 refresh: a built-in seeded before its design elements existed gets
+  // the redesigned content (data + preview), keeping everything
+  // browser-local about the record (id, favorite, usage, sortOrder, …).
+  // Built-ins are protected (never user-edited), so there's no local
+  // customization to lose; an admin's Firestore override still wins on
+  // merge exactly as before.
+  const seedsByKey = new Map(BUILT_IN_TEMPLATES.map((seed) => [seed.builtInKey, seed]));
+  for (const [key, summary] of existingByKey) {
+    const seed = seedsByKey.get(key);
+    if (!seed || !seed.data.items.some((it) => it.type === "element")) continue;
+    // eslint-disable-next-line no-await-in-loop
+    const full = await getTemplateById(summary.id);
+    if (!full || !full.data || full.data.items?.some((it) => it.type === "element")) continue;
+    const refreshed = withChecksum({
+      ...full,
+      checksum: undefined,
+      data: seed.data,
+      previewSnapshot: buildPreviewSnapshot(seed.data),
+      thumbnail: seed.thumbnail ?? full.thumbnail ?? null,
+      objectCount: seed.data.items.length,
+      pageCount: seed.data.pages.length,
+      updatedAt: Date.now(),
+    });
+    // eslint-disable-next-line no-await-in-loop
+    await withStore("readwrite", (store) => store.put(refreshed));
   }
 
   for (const [index, seed] of BUILT_IN_TEMPLATES.entries()) {

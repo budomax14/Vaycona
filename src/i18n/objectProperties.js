@@ -43,6 +43,17 @@ export const OBJECT_PROPERTIES_STRINGS = {
       color: "Color",
       opacity: "Opacity",
     },
+    element: {
+      fill: "Fill",
+      stroke: "Stroke",
+      gradient: "Gradient",
+      numbered: (label, n) => `${label} ${n}`,
+      opacity: "Opacity",
+      resetColors: "Reset colors",
+      resetColorsTitle: "Restore the element's original colors",
+      loadingColors: "Loading colors…",
+      fixedColors: "Original colors",
+    },
     frame: {
       frameShape: "Frame shape",
       replaceImage: "Replace image",
@@ -270,6 +281,17 @@ export const OBJECT_PROPERTIES_STRINGS = {
     icon: {
       color: "Couleur",
       opacity: "Opacité",
+    },
+    element: {
+      fill: "Remplissage",
+      stroke: "Contour",
+      gradient: "Dégradé",
+      numbered: (label, n) => `${label} ${n}`,
+      opacity: "Opacité",
+      resetColors: "Rétablir les couleurs",
+      resetColorsTitle: "Rétablir les couleurs d'origine de l'élément",
+      loadingColors: "Chargement des couleurs…",
+      fixedColors: "Couleurs d'origine",
     },
     frame: {
       frameShape: "Forme du cadre",

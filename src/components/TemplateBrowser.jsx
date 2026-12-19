@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Heart, Layers, Lock, MoreVertical, Plus, RectangleHorizontal, RectangleVertical, Repeat2, Search, Trash2, X } from "lucide-react";
-import TemplateMiniPreview from "./TemplateMiniPreview";
+import TemplateMiniPreview, { TemplateElementOverlay } from "./TemplateMiniPreview";
 import { PAGE_SIZE_PRESETS, UNITS, getUnit, orientationOf } from "../pageSizes";
 import { TEMPLATE_CATEGORIES } from "../templateService";
 import { TIER_RANK } from "../subscriptionContext";
@@ -508,7 +508,12 @@ function TemplateCard({ template, unit = "in", locked, onSelect, onRequireUpgrad
       >
         <div className="relative aspect-square w-full bg-gray-50">
           {template.thumbnail ? (
-            <img src={template.thumbnail} alt="" className="h-full w-full object-cover" />
+            <>
+              <img src={template.thumbnail} alt="" className="h-full w-full object-cover" />
+              {/* Static thumbnails predate the design elements templates now
+                  carry — layer those on top so the card matches the design. */}
+              <TemplateElementOverlay page={template.previewSnapshot?.page} items={template.previewSnapshot?.items} />
+            </>
           ) : (
             <TemplateMiniPreview
               page={template.previewSnapshot?.page || { id: "x", width: template.pageWidth || 1, height: template.pageHeight || 1, background: "#fff" }}

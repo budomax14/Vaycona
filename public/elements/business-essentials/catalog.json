@@ -1,0 +1,7272 @@
+{
+  "version": 1,
+  "collection": "Vaycona Business Essentials Vol. 1",
+  "count": 250,
+  "assets": [
+    {
+      "id": "geometric-accents-01",
+      "name": "Diagonal Stack 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-01-diagonal-stack-1.svg",
+      "png": "geometric-accents/png/geometric-accents-01-diagonal-stack-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "diagonal stack 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-02",
+      "name": "Diagonal Stack 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-02-diagonal-stack-2.svg",
+      "png": "geometric-accents/png/geometric-accents-02-diagonal-stack-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "diagonal stack 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-03",
+      "name": "Diagonal Stack 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-03-diagonal-stack-3.svg",
+      "png": "geometric-accents/png/geometric-accents-03-diagonal-stack-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "diagonal stack 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-04",
+      "name": "Folded Corner 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-04-folded-corner-1.svg",
+      "png": "geometric-accents/png/geometric-accents-04-folded-corner-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "folded corner 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-05",
+      "name": "Folded Corner 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-05-folded-corner-2.svg",
+      "png": "geometric-accents/png/geometric-accents-05-folded-corner-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "folded corner 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-06",
+      "name": "Folded Corner 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-06-folded-corner-3.svg",
+      "png": "geometric-accents/png/geometric-accents-06-folded-corner-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "folded corner 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-07",
+      "name": "Split Arrow 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-07-split-arrow-1.svg",
+      "png": "geometric-accents/png/geometric-accents-07-split-arrow-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "split arrow 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-08",
+      "name": "Split Arrow 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-08-split-arrow-2.svg",
+      "png": "geometric-accents/png/geometric-accents-08-split-arrow-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "split arrow 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-09",
+      "name": "Split Arrow 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-09-split-arrow-3.svg",
+      "png": "geometric-accents/png/geometric-accents-09-split-arrow-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "split arrow 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-10",
+      "name": "Architectural Steps 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-10-architectural-steps-1.svg",
+      "png": "geometric-accents/png/geometric-accents-10-architectural-steps-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "architectural steps 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-11",
+      "name": "Architectural Steps 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-11-architectural-steps-2.svg",
+      "png": "geometric-accents/png/geometric-accents-11-architectural-steps-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "architectural steps 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-12",
+      "name": "Architectural Steps 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-12-architectural-steps-3.svg",
+      "png": "geometric-accents/png/geometric-accents-12-architectural-steps-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "architectural steps 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-13",
+      "name": "Offset Diamonds 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-13-offset-diamonds-1.svg",
+      "png": "geometric-accents/png/geometric-accents-13-offset-diamonds-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "offset diamonds 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-14",
+      "name": "Offset Diamonds 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-14-offset-diamonds-2.svg",
+      "png": "geometric-accents/png/geometric-accents-14-offset-diamonds-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "offset diamonds 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-15",
+      "name": "Offset Diamonds 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-15-offset-diamonds-3.svg",
+      "png": "geometric-accents/png/geometric-accents-15-offset-diamonds-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "offset diamonds 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-16",
+      "name": "Minimal Slash 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-16-minimal-slash-1.svg",
+      "png": "geometric-accents/png/geometric-accents-16-minimal-slash-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "minimal slash 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-17",
+      "name": "Minimal Slash 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-17-minimal-slash-2.svg",
+      "png": "geometric-accents/png/geometric-accents-17-minimal-slash-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "minimal slash 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-18",
+      "name": "Minimal Slash 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-18-minimal-slash-3.svg",
+      "png": "geometric-accents/png/geometric-accents-18-minimal-slash-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "minimal slash 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-19",
+      "name": "Facet Shard 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-19-facet-shard-1.svg",
+      "png": "geometric-accents/png/geometric-accents-19-facet-shard-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "facet shard 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-20",
+      "name": "Facet Shard 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-20-facet-shard-2.svg",
+      "png": "geometric-accents/png/geometric-accents-20-facet-shard-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "facet shard 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-21",
+      "name": "Facet Shard 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-21-facet-shard-3.svg",
+      "png": "geometric-accents/png/geometric-accents-21-facet-shard-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "facet shard 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-22",
+      "name": "Angular Wing 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-22-angular-wing-1.svg",
+      "png": "geometric-accents/png/geometric-accents-22-angular-wing-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "angular wing 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-23",
+      "name": "Angular Wing 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-23-angular-wing-2.svg",
+      "png": "geometric-accents/png/geometric-accents-23-angular-wing-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "angular wing 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-24",
+      "name": "Angular Wing 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-24-angular-wing-3.svg",
+      "png": "geometric-accents/png/geometric-accents-24-angular-wing-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "angular wing 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-25",
+      "name": "Modern Chevron 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-25-modern-chevron-1.svg",
+      "png": "geometric-accents/png/geometric-accents-25-modern-chevron-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "modern chevron 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-26",
+      "name": "Modern Chevron 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-26-modern-chevron-2.svg",
+      "png": "geometric-accents/png/geometric-accents-26-modern-chevron-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "modern chevron 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-27",
+      "name": "Modern Chevron 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-27-modern-chevron-3.svg",
+      "png": "geometric-accents/png/geometric-accents-27-modern-chevron-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "modern chevron 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-28",
+      "name": "Grid Cutout 1",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-28-grid-cutout-1.svg",
+      "png": "geometric-accents/png/geometric-accents-28-grid-cutout-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "grid cutout 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-29",
+      "name": "Grid Cutout 2",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-29-grid-cutout-2.svg",
+      "png": "geometric-accents/png/geometric-accents-29-grid-cutout-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "grid cutout 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "geometric-accents-30",
+      "name": "Grid Cutout 3",
+      "category": "geometric-accents",
+      "svg": "geometric-accents/svg/geometric-accents-30-grid-cutout-3.svg",
+      "png": "geometric-accents/png/geometric-accents-30-grid-cutout-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "geometric accents",
+        "grid cutout 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-01",
+      "name": "Double Rule 1",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-01-double-rule-1.svg",
+      "png": "luxury-corners/png/luxury-corners-01-double-rule-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "luxury corners",
+        "double rule 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-02",
+      "name": "Double Rule 2",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-02-double-rule-2.svg",
+      "png": "luxury-corners/png/luxury-corners-02-double-rule-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "double rule 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-03",
+      "name": "Double Rule 3",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-03-double-rule-3.svg",
+      "png": "luxury-corners/png/luxury-corners-03-double-rule-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "double rule 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-04",
+      "name": "Double Rule 4",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-04-double-rule-4.svg",
+      "png": "luxury-corners/png/luxury-corners-04-double-rule-4.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#D4AA52"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "double rule 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-05",
+      "name": "Double Rule 5",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-05-double-rule-5.svg",
+      "png": "luxury-corners/png/luxury-corners-05-double-rule-5.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#E66B38"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "double rule 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-06",
+      "name": "Art Deco 1",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-06-art-deco-1.svg",
+      "png": "luxury-corners/png/luxury-corners-06-art-deco-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "luxury corners",
+        "art deco 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-07",
+      "name": "Art Deco 2",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-07-art-deco-2.svg",
+      "png": "luxury-corners/png/luxury-corners-07-art-deco-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "art deco 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-08",
+      "name": "Art Deco 3",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-08-art-deco-3.svg",
+      "png": "luxury-corners/png/luxury-corners-08-art-deco-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "art deco 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-09",
+      "name": "Art Deco 4",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-09-art-deco-4.svg",
+      "png": "luxury-corners/png/luxury-corners-09-art-deco-4.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#D4AA52"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "art deco 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-10",
+      "name": "Art Deco 5",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-10-art-deco-5.svg",
+      "png": "luxury-corners/png/luxury-corners-10-art-deco-5.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#E66B38"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "art deco 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-11",
+      "name": "Beveled 1",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-11-beveled-1.svg",
+      "png": "luxury-corners/png/luxury-corners-11-beveled-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "luxury corners",
+        "beveled 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-12",
+      "name": "Beveled 2",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-12-beveled-2.svg",
+      "png": "luxury-corners/png/luxury-corners-12-beveled-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "beveled 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-13",
+      "name": "Beveled 3",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-13-beveled-3.svg",
+      "png": "luxury-corners/png/luxury-corners-13-beveled-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "beveled 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-14",
+      "name": "Beveled 4",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-14-beveled-4.svg",
+      "png": "luxury-corners/png/luxury-corners-14-beveled-4.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#D4AA52"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "beveled 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-15",
+      "name": "Beveled 5",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-15-beveled-5.svg",
+      "png": "luxury-corners/png/luxury-corners-15-beveled-5.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#E66B38"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "beveled 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-16",
+      "name": "Rounded 1",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-16-rounded-1.svg",
+      "png": "luxury-corners/png/luxury-corners-16-rounded-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "luxury corners",
+        "rounded 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-17",
+      "name": "Rounded 2",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-17-rounded-2.svg",
+      "png": "luxury-corners/png/luxury-corners-17-rounded-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "rounded 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-18",
+      "name": "Rounded 3",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-18-rounded-3.svg",
+      "png": "luxury-corners/png/luxury-corners-18-rounded-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "rounded 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-19",
+      "name": "Rounded 4",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-19-rounded-4.svg",
+      "png": "luxury-corners/png/luxury-corners-19-rounded-4.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#D4AA52"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "rounded 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-20",
+      "name": "Rounded 5",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-20-rounded-5.svg",
+      "png": "luxury-corners/png/luxury-corners-20-rounded-5.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#E66B38"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "rounded 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-21",
+      "name": "Diamond Inlay 1",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-21-diamond-inlay-1.svg",
+      "png": "luxury-corners/png/luxury-corners-21-diamond-inlay-1.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "luxury corners",
+        "diamond inlay 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-22",
+      "name": "Diamond Inlay 2",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-22-diamond-inlay-2.svg",
+      "png": "luxury-corners/png/luxury-corners-22-diamond-inlay-2.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "diamond inlay 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-23",
+      "name": "Diamond Inlay 3",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-23-diamond-inlay-3.svg",
+      "png": "luxury-corners/png/luxury-corners-23-diamond-inlay-3.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "diamond inlay 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-24",
+      "name": "Diamond Inlay 4",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-24-diamond-inlay-4.svg",
+      "png": "luxury-corners/png/luxury-corners-24-diamond-inlay-4.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#D4AA52"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "diamond inlay 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "luxury-corners-25",
+      "name": "Diamond Inlay 5",
+      "category": "luxury-corners",
+      "svg": "luxury-corners/svg/luxury-corners-25-diamond-inlay-5.svg",
+      "png": "luxury-corners/png/luxury-corners-25-diamond-inlay-5.png",
+      "viewBox": [
+        0,
+        0,
+        250,
+        250
+      ],
+      "width": 250,
+      "height": 250,
+      "colors": [
+        "#E66B38"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "luxury corners",
+        "diamond inlay 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "abstract-waves-01",
+      "name": "Swell 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-01-swell-1.svg",
+      "png": "abstract-waves/png/abstract-waves-01-swell-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "swell 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-02",
+      "name": "Swell 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-02-swell-2.svg",
+      "png": "abstract-waves/png/abstract-waves-02-swell-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "swell 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-03",
+      "name": "Swell 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-03-swell-3.svg",
+      "png": "abstract-waves/png/abstract-waves-03-swell-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "swell 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-04",
+      "name": "Ripple 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-04-ripple-1.svg",
+      "png": "abstract-waves/png/abstract-waves-04-ripple-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "ripple 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-05",
+      "name": "Ripple 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-05-ripple-2.svg",
+      "png": "abstract-waves/png/abstract-waves-05-ripple-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "ripple 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-06",
+      "name": "Ripple 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-06-ripple-3.svg",
+      "png": "abstract-waves/png/abstract-waves-06-ripple-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "ripple 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-07",
+      "name": "Horizon 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-07-horizon-1.svg",
+      "png": "abstract-waves/png/abstract-waves-07-horizon-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "horizon 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-08",
+      "name": "Horizon 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-08-horizon-2.svg",
+      "png": "abstract-waves/png/abstract-waves-08-horizon-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "horizon 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-09",
+      "name": "Horizon 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-09-horizon-3.svg",
+      "png": "abstract-waves/png/abstract-waves-09-horizon-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "horizon 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-10",
+      "name": "Current 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-10-current-1.svg",
+      "png": "abstract-waves/png/abstract-waves-10-current-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "current 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-11",
+      "name": "Current 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-11-current-2.svg",
+      "png": "abstract-waves/png/abstract-waves-11-current-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "current 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-12",
+      "name": "Current 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-12-current-3.svg",
+      "png": "abstract-waves/png/abstract-waves-12-current-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "current 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-13",
+      "name": "Flow 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-13-flow-1.svg",
+      "png": "abstract-waves/png/abstract-waves-13-flow-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "flow 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-14",
+      "name": "Flow 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-14-flow-2.svg",
+      "png": "abstract-waves/png/abstract-waves-14-flow-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "flow 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-15",
+      "name": "Flow 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-15-flow-3.svg",
+      "png": "abstract-waves/png/abstract-waves-15-flow-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "flow 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-16",
+      "name": "Crest 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-16-crest-1.svg",
+      "png": "abstract-waves/png/abstract-waves-16-crest-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "crest 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-17",
+      "name": "Crest 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-17-crest-2.svg",
+      "png": "abstract-waves/png/abstract-waves-17-crest-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "crest 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-18",
+      "name": "Crest 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-18-crest-3.svg",
+      "png": "abstract-waves/png/abstract-waves-18-crest-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "crest 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-19",
+      "name": "Tide 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-19-tide-1.svg",
+      "png": "abstract-waves/png/abstract-waves-19-tide-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "tide 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-20",
+      "name": "Tide 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-20-tide-2.svg",
+      "png": "abstract-waves/png/abstract-waves-20-tide-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "tide 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-21",
+      "name": "Tide 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-21-tide-3.svg",
+      "png": "abstract-waves/png/abstract-waves-21-tide-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "tide 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-22",
+      "name": "Silk 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-22-silk-1.svg",
+      "png": "abstract-waves/png/abstract-waves-22-silk-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#142D23",
+        "#5C8C69",
+        "#C6DDBC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "silk 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-23",
+      "name": "Silk 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-23-silk-2.svg",
+      "png": "abstract-waves/png/abstract-waves-23-silk-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "silk 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-24",
+      "name": "Silk 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-24-silk-3.svg",
+      "png": "abstract-waves/png/abstract-waves-24-silk-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "silk 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-25",
+      "name": "Drift 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-25-drift-1.svg",
+      "png": "abstract-waves/png/abstract-waves-25-drift-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#152A46",
+        "#3875AE",
+        "#C8E2F3"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "drift 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-26",
+      "name": "Drift 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-26-drift-2.svg",
+      "png": "abstract-waves/png/abstract-waves-26-drift-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "drift 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-27",
+      "name": "Drift 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-27-drift-3.svg",
+      "png": "abstract-waves/png/abstract-waves-27-drift-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "drift 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-28",
+      "name": "Cascade 1",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-28-cascade-1.svg",
+      "png": "abstract-waves/png/abstract-waves-28-cascade-1.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#141719",
+        "#B6BBC2",
+        "#F1F3F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "cascade 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-29",
+      "name": "Cascade 2",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-29-cascade-2.svg",
+      "png": "abstract-waves/png/abstract-waves-29-cascade-2.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "cascade 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "abstract-waves-30",
+      "name": "Cascade 3",
+      "category": "abstract-waves",
+      "svg": "abstract-waves/svg/abstract-waves-30-cascade-3.svg",
+      "png": "abstract-waves/png/abstract-waves-30-cascade-3.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        280
+      ],
+      "width": 400,
+      "height": 280,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "abstract waves",
+        "cascade 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 538
+    },
+    {
+      "id": "decorative-lines-01",
+      "name": "Center Dot 1",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-01-center-dot-1.svg",
+      "png": "decorative-lines/png/decorative-lines-01-center-dot-1.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B1863C"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "center dot 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-02",
+      "name": "Center Dot 2",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-02-center-dot-2.svg",
+      "png": "decorative-lines/png/decorative-lines-02-center-dot-2.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "center dot 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-03",
+      "name": "Center Dot 3",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-03-center-dot-3.svg",
+      "png": "decorative-lines/png/decorative-lines-03-center-dot-3.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "center dot 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-04",
+      "name": "Center Dot 4",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-04-center-dot-4.svg",
+      "png": "decorative-lines/png/decorative-lines-04-center-dot-4.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "center dot 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-05",
+      "name": "Center Dot 5",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-05-center-dot-5.svg",
+      "png": "decorative-lines/png/decorative-lines-05-center-dot-5.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "center dot 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-06",
+      "name": "Diamond 1",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-06-diamond-1.svg",
+      "png": "decorative-lines/png/decorative-lines-06-diamond-1.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B1863C"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "diamond 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-07",
+      "name": "Diamond 2",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-07-diamond-2.svg",
+      "png": "decorative-lines/png/decorative-lines-07-diamond-2.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "diamond 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-08",
+      "name": "Diamond 3",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-08-diamond-3.svg",
+      "png": "decorative-lines/png/decorative-lines-08-diamond-3.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "diamond 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-09",
+      "name": "Diamond 4",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-09-diamond-4.svg",
+      "png": "decorative-lines/png/decorative-lines-09-diamond-4.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "diamond 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-10",
+      "name": "Diamond 5",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-10-diamond-5.svg",
+      "png": "decorative-lines/png/decorative-lines-10-diamond-5.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "diamond 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-11",
+      "name": "Double Bar 1",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-11-double-bar-1.svg",
+      "png": "decorative-lines/png/decorative-lines-11-double-bar-1.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B1863C"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "double bar 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-12",
+      "name": "Double Bar 2",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-12-double-bar-2.svg",
+      "png": "decorative-lines/png/decorative-lines-12-double-bar-2.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "double bar 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-13",
+      "name": "Double Bar 3",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-13-double-bar-3.svg",
+      "png": "decorative-lines/png/decorative-lines-13-double-bar-3.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "double bar 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-14",
+      "name": "Double Bar 4",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-14-double-bar-4.svg",
+      "png": "decorative-lines/png/decorative-lines-14-double-bar-4.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "double bar 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-15",
+      "name": "Double Bar 5",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-15-double-bar-5.svg",
+      "png": "decorative-lines/png/decorative-lines-15-double-bar-5.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "double bar 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-16",
+      "name": "Flourish 1",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-16-flourish-1.svg",
+      "png": "decorative-lines/png/decorative-lines-16-flourish-1.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B1863C"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "flourish 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-17",
+      "name": "Flourish 2",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-17-flourish-2.svg",
+      "png": "decorative-lines/png/decorative-lines-17-flourish-2.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "flourish 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-18",
+      "name": "Flourish 3",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-18-flourish-3.svg",
+      "png": "decorative-lines/png/decorative-lines-18-flourish-3.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "flourish 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-19",
+      "name": "Flourish 4",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-19-flourish-4.svg",
+      "png": "decorative-lines/png/decorative-lines-19-flourish-4.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "flourish 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-20",
+      "name": "Flourish 5",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-20-flourish-5.svg",
+      "png": "decorative-lines/png/decorative-lines-20-flourish-5.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "flourish 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-21",
+      "name": "Five Dot 1",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-21-five-dot-1.svg",
+      "png": "decorative-lines/png/decorative-lines-21-five-dot-1.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B1863C"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "five dot 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-22",
+      "name": "Five Dot 2",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-22-five-dot-2.svg",
+      "png": "decorative-lines/png/decorative-lines-22-five-dot-2.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "five dot 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-23",
+      "name": "Five Dot 3",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-23-five-dot-3.svg",
+      "png": "decorative-lines/png/decorative-lines-23-five-dot-3.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "five dot 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-24",
+      "name": "Five Dot 4",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-24-five-dot-4.svg",
+      "png": "decorative-lines/png/decorative-lines-24-five-dot-4.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "five dot 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "decorative-lines-25",
+      "name": "Five Dot 5",
+      "category": "decorative-lines",
+      "svg": "decorative-lines/svg/decorative-lines-25-five-dot-5.svg",
+      "png": "decorative-lines/png/decorative-lines-25-five-dot-5.png",
+      "viewBox": [
+        0,
+        0,
+        360,
+        60
+      ],
+      "width": 360,
+      "height": 60,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "decorative lines",
+        "five dot 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 128
+    },
+    {
+      "id": "contact-icons-01",
+      "name": "Phone Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-01-phone-outline.svg",
+      "png": "contact-icons/png/contact-icons-01-phone-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "phone outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-02",
+      "name": "Phone Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-02-phone-circle.svg",
+      "png": "contact-icons/png/contact-icons-02-phone-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "phone circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-03",
+      "name": "Email Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-03-email-outline.svg",
+      "png": "contact-icons/png/contact-icons-03-email-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "email outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-04",
+      "name": "Email Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-04-email-circle.svg",
+      "png": "contact-icons/png/contact-icons-04-email-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "email circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-05",
+      "name": "Website Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-05-website-outline.svg",
+      "png": "contact-icons/png/contact-icons-05-website-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "website outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-06",
+      "name": "Website Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-06-website-circle.svg",
+      "png": "contact-icons/png/contact-icons-06-website-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "website circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-07",
+      "name": "Location Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-07-location-outline.svg",
+      "png": "contact-icons/png/contact-icons-07-location-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "location outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-08",
+      "name": "Location Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-08-location-circle.svg",
+      "png": "contact-icons/png/contact-icons-08-location-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "location circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-09",
+      "name": "Chat Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-09-chat-outline.svg",
+      "png": "contact-icons/png/contact-icons-09-chat-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "chat outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-10",
+      "name": "Chat Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-10-chat-circle.svg",
+      "png": "contact-icons/png/contact-icons-10-chat-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "chat circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-11",
+      "name": "Clock Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-11-clock-outline.svg",
+      "png": "contact-icons/png/contact-icons-11-clock-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "clock outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-12",
+      "name": "Clock Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-12-clock-circle.svg",
+      "png": "contact-icons/png/contact-icons-12-clock-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "clock circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-13",
+      "name": "Camera Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-13-camera-outline.svg",
+      "png": "contact-icons/png/contact-icons-13-camera-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "camera outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-14",
+      "name": "Camera Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-14-camera-circle.svg",
+      "png": "contact-icons/png/contact-icons-14-camera-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "camera circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-15",
+      "name": "Link Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-15-link-outline.svg",
+      "png": "contact-icons/png/contact-icons-15-link-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "link outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-16",
+      "name": "Link Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-16-link-circle.svg",
+      "png": "contact-icons/png/contact-icons-16-link-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "link circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-17",
+      "name": "Person Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-17-person-outline.svg",
+      "png": "contact-icons/png/contact-icons-17-person-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "person outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-18",
+      "name": "Person Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-18-person-circle.svg",
+      "png": "contact-icons/png/contact-icons-18-person-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "person circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-19",
+      "name": "Office Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-19-office-outline.svg",
+      "png": "contact-icons/png/contact-icons-19-office-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "office outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-20",
+      "name": "Office Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-20-office-circle.svg",
+      "png": "contact-icons/png/contact-icons-20-office-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "office circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-21",
+      "name": "Shopping Bag Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-21-shopping-bag-outline.svg",
+      "png": "contact-icons/png/contact-icons-21-shopping-bag-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "shopping bag outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-22",
+      "name": "Shopping Bag Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-22-shopping-bag-circle.svg",
+      "png": "contact-icons/png/contact-icons-22-shopping-bag-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "shopping bag circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-23",
+      "name": "Portfolio Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-23-portfolio-outline.svg",
+      "png": "contact-icons/png/contact-icons-23-portfolio-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "portfolio outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-24",
+      "name": "Portfolio Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-24-portfolio-circle.svg",
+      "png": "contact-icons/png/contact-icons-24-portfolio-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "portfolio circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-25",
+      "name": "Calendar Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-25-calendar-outline.svg",
+      "png": "contact-icons/png/contact-icons-25-calendar-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "calendar outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-26",
+      "name": "Calendar Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-26-calendar-circle.svg",
+      "png": "contact-icons/png/contact-icons-26-calendar-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "calendar circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-27",
+      "name": "Qr Placeholder Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-27-qr-placeholder-outline.svg",
+      "png": "contact-icons/png/contact-icons-27-qr-placeholder-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "qr placeholder outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-28",
+      "name": "Qr Placeholder Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-28-qr-placeholder-circle.svg",
+      "png": "contact-icons/png/contact-icons-28-qr-placeholder-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "qr placeholder circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-29",
+      "name": "Fax Outline",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-29-fax-outline.svg",
+      "png": "contact-icons/png/contact-icons-29-fax-outline.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "fax outline",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "contact-icons-30",
+      "name": "Fax Circle",
+      "category": "contact-icons",
+      "svg": "contact-icons/svg/contact-icons-30-fax-circle.svg",
+      "png": "contact-icons/png/contact-icons-30-fax-circle.png",
+      "viewBox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "width": 64,
+      "height": 64,
+      "colors": [
+        "#1A2535",
+        "#FFFFFF"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "contact icons",
+        "fax circle",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 512,
+      "pngHeight": 512
+    },
+    {
+      "id": "logo-holders-01",
+      "name": "Circle 1",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-01-circle-1.svg",
+      "png": "logo-holders/png/logo-holders-01-circle-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "circle 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-02",
+      "name": "Circle 2",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-02-circle-2.svg",
+      "png": "logo-holders/png/logo-holders-02-circle-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "circle 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-03",
+      "name": "Circle 3",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-03-circle-3.svg",
+      "png": "logo-holders/png/logo-holders-03-circle-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "circle 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-04",
+      "name": "Circle 4",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-04-circle-4.svg",
+      "png": "logo-holders/png/logo-holders-04-circle-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "circle 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-05",
+      "name": "Hexagon 1",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-05-hexagon-1.svg",
+      "png": "logo-holders/png/logo-holders-05-hexagon-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "hexagon 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-06",
+      "name": "Hexagon 2",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-06-hexagon-2.svg",
+      "png": "logo-holders/png/logo-holders-06-hexagon-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "hexagon 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-07",
+      "name": "Hexagon 3",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-07-hexagon-3.svg",
+      "png": "logo-holders/png/logo-holders-07-hexagon-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "hexagon 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-08",
+      "name": "Hexagon 4",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-08-hexagon-4.svg",
+      "png": "logo-holders/png/logo-holders-08-hexagon-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "hexagon 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-09",
+      "name": "Diamond 1",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-09-diamond-1.svg",
+      "png": "logo-holders/png/logo-holders-09-diamond-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "diamond 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-10",
+      "name": "Diamond 2",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-10-diamond-2.svg",
+      "png": "logo-holders/png/logo-holders-10-diamond-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "diamond 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-11",
+      "name": "Diamond 3",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-11-diamond-3.svg",
+      "png": "logo-holders/png/logo-holders-11-diamond-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "diamond 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-12",
+      "name": "Diamond 4",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-12-diamond-4.svg",
+      "png": "logo-holders/png/logo-holders-12-diamond-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "diamond 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-13",
+      "name": "Rounded Square 1",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-13-rounded-square-1.svg",
+      "png": "logo-holders/png/logo-holders-13-rounded-square-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "rounded square 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-14",
+      "name": "Rounded Square 2",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-14-rounded-square-2.svg",
+      "png": "logo-holders/png/logo-holders-14-rounded-square-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "rounded square 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-15",
+      "name": "Rounded Square 3",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-15-rounded-square-3.svg",
+      "png": "logo-holders/png/logo-holders-15-rounded-square-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "rounded square 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-16",
+      "name": "Rounded Square 4",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-16-rounded-square-4.svg",
+      "png": "logo-holders/png/logo-holders-16-rounded-square-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "rounded square 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-17",
+      "name": "Shield 1",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-17-shield-1.svg",
+      "png": "logo-holders/png/logo-holders-17-shield-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "shield 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-18",
+      "name": "Shield 2",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-18-shield-2.svg",
+      "png": "logo-holders/png/logo-holders-18-shield-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "shield 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-19",
+      "name": "Shield 3",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-19-shield-3.svg",
+      "png": "logo-holders/png/logo-holders-19-shield-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "shield 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "logo-holders-20",
+      "name": "Shield 4",
+      "category": "logo-holders",
+      "svg": "logo-holders/svg/logo-holders-20-shield-4.svg",
+      "png": "logo-holders/png/logo-holders-20-shield-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "logo holders",
+        "shield 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-01",
+      "name": "Halftone Dots 1",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-01-halftone-dots-1.svg",
+      "png": "patterns/png/patterns-01-halftone-dots-1.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "halftone dots 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-02",
+      "name": "Halftone Dots 2",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-02-halftone-dots-2.svg",
+      "png": "patterns/png/patterns-02-halftone-dots-2.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "halftone dots 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-03",
+      "name": "Halftone Dots 3",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-03-halftone-dots-3.svg",
+      "png": "patterns/png/patterns-03-halftone-dots-3.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "halftone dots 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-04",
+      "name": "Halftone Dots 4",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-04-halftone-dots-4.svg",
+      "png": "patterns/png/patterns-04-halftone-dots-4.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "halftone dots 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-05",
+      "name": "Diamonds 1",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-05-diamonds-1.svg",
+      "png": "patterns/png/patterns-05-diamonds-1.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diamonds 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-06",
+      "name": "Diamonds 2",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-06-diamonds-2.svg",
+      "png": "patterns/png/patterns-06-diamonds-2.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diamonds 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-07",
+      "name": "Diamonds 3",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-07-diamonds-3.svg",
+      "png": "patterns/png/patterns-07-diamonds-3.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diamonds 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-08",
+      "name": "Diamonds 4",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-08-diamonds-4.svg",
+      "png": "patterns/png/patterns-08-diamonds-4.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diamonds 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-09",
+      "name": "Cross Grid 1",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-09-cross-grid-1.svg",
+      "png": "patterns/png/patterns-09-cross-grid-1.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "cross grid 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-10",
+      "name": "Cross Grid 2",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-10-cross-grid-2.svg",
+      "png": "patterns/png/patterns-10-cross-grid-2.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "cross grid 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-11",
+      "name": "Cross Grid 3",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-11-cross-grid-3.svg",
+      "png": "patterns/png/patterns-11-cross-grid-3.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "cross grid 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-12",
+      "name": "Cross Grid 4",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-12-cross-grid-4.svg",
+      "png": "patterns/png/patterns-12-cross-grid-4.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "cross grid 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-13",
+      "name": "Diagonal Hatch 1",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-13-diagonal-hatch-1.svg",
+      "png": "patterns/png/patterns-13-diagonal-hatch-1.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diagonal hatch 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-14",
+      "name": "Diagonal Hatch 2",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-14-diagonal-hatch-2.svg",
+      "png": "patterns/png/patterns-14-diagonal-hatch-2.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diagonal hatch 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-15",
+      "name": "Diagonal Hatch 3",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-15-diagonal-hatch-3.svg",
+      "png": "patterns/png/patterns-15-diagonal-hatch-3.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diagonal hatch 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-16",
+      "name": "Diagonal Hatch 4",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-16-diagonal-hatch-4.svg",
+      "png": "patterns/png/patterns-16-diagonal-hatch-4.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "diagonal hatch 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-17",
+      "name": "Honeycomb 1",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-17-honeycomb-1.svg",
+      "png": "patterns/png/patterns-17-honeycomb-1.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#B6BBC2"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "honeycomb 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-18",
+      "name": "Honeycomb 2",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-18-honeycomb-2.svg",
+      "png": "patterns/png/patterns-18-honeycomb-2.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#008D89"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "honeycomb 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-19",
+      "name": "Honeycomb 3",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-19-honeycomb-3.svg",
+      "png": "patterns/png/patterns-19-honeycomb-3.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#7452BB"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "honeycomb 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "patterns-20",
+      "name": "Honeycomb 4",
+      "category": "patterns",
+      "svg": "patterns/svg/patterns-20-honeycomb-4.svg",
+      "png": "patterns/png/patterns-20-honeycomb-4.png",
+      "viewBox": [
+        0,
+        0,
+        240,
+        240
+      ],
+      "width": 240,
+      "height": 240,
+      "colors": [
+        "#BE7854"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "patterns",
+        "honeycomb 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "metallic-accents-01",
+      "name": "Swoosh Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-01-swoosh-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-01-swoosh-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#AD7523",
+        "#F8E4A0",
+        "#B9873C",
+        "#FFF5C8",
+        "#A46C21"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "swoosh gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-02",
+      "name": "Swoosh Silver",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-02-swoosh-silver.svg",
+      "png": "metallic-accents/png/metallic-accents-02-swoosh-silver.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#6B7683",
+        "#E7EDF3",
+        "#9199A5",
+        "#FFFFFF",
+        "#657180"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "swoosh silver",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-03",
+      "name": "Swoosh Rose Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-03-swoosh-rose-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-03-swoosh-rose-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#8E4936",
+        "#EAC5A9",
+        "#B3775C",
+        "#F9DCD1",
+        "#8C483D"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "swoosh rose gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-04",
+      "name": "Swoosh Gunmetal",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-04-swoosh-gunmetal.svg",
+      "png": "metallic-accents/png/metallic-accents-04-swoosh-gunmetal.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#2D3037",
+        "#929AA7",
+        "#4D515B",
+        "#D6DEE7",
+        "#272B33"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "swoosh gunmetal",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-05",
+      "name": "Diagonal Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-05-diagonal-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-05-diagonal-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#AD7523",
+        "#F8E4A0",
+        "#B9873C",
+        "#FFF5C8",
+        "#A46C21"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "diagonal gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-06",
+      "name": "Diagonal Silver",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-06-diagonal-silver.svg",
+      "png": "metallic-accents/png/metallic-accents-06-diagonal-silver.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#6B7683",
+        "#E7EDF3",
+        "#9199A5",
+        "#FFFFFF",
+        "#657180"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "diagonal silver",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-07",
+      "name": "Diagonal Rose Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-07-diagonal-rose-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-07-diagonal-rose-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#8E4936",
+        "#EAC5A9",
+        "#B3775C",
+        "#F9DCD1",
+        "#8C483D"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "diagonal rose gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-08",
+      "name": "Diagonal Gunmetal",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-08-diagonal-gunmetal.svg",
+      "png": "metallic-accents/png/metallic-accents-08-diagonal-gunmetal.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#2D3037",
+        "#929AA7",
+        "#4D515B",
+        "#D6DEE7",
+        "#272B33"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "diagonal gunmetal",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-09",
+      "name": "Ribbon Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-09-ribbon-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-09-ribbon-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#AD7523",
+        "#F8E4A0",
+        "#B9873C",
+        "#FFF5C8",
+        "#A46C21"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "ribbon gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-10",
+      "name": "Ribbon Silver",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-10-ribbon-silver.svg",
+      "png": "metallic-accents/png/metallic-accents-10-ribbon-silver.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#6B7683",
+        "#E7EDF3",
+        "#9199A5",
+        "#FFFFFF",
+        "#657180"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "ribbon silver",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-11",
+      "name": "Ribbon Rose Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-11-ribbon-rose-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-11-ribbon-rose-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#8E4936",
+        "#EAC5A9",
+        "#B3775C",
+        "#F9DCD1",
+        "#8C483D"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "ribbon rose gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-12",
+      "name": "Ribbon Gunmetal",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-12-ribbon-gunmetal.svg",
+      "png": "metallic-accents/png/metallic-accents-12-ribbon-gunmetal.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#2D3037",
+        "#929AA7",
+        "#4D515B",
+        "#D6DEE7",
+        "#272B33"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "ribbon gunmetal",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-13",
+      "name": "Edge Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-13-edge-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-13-edge-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#AD7523",
+        "#F8E4A0",
+        "#B9873C",
+        "#FFF5C8",
+        "#A46C21"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "edge gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-14",
+      "name": "Edge Silver",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-14-edge-silver.svg",
+      "png": "metallic-accents/png/metallic-accents-14-edge-silver.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#6B7683",
+        "#E7EDF3",
+        "#9199A5",
+        "#FFFFFF",
+        "#657180"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "edge silver",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-15",
+      "name": "Edge Rose Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-15-edge-rose-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-15-edge-rose-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#8E4936",
+        "#EAC5A9",
+        "#B3775C",
+        "#F9DCD1",
+        "#8C483D"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "edge rose gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-16",
+      "name": "Edge Gunmetal",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-16-edge-gunmetal.svg",
+      "png": "metallic-accents/png/metallic-accents-16-edge-gunmetal.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#2D3037",
+        "#929AA7",
+        "#4D515B",
+        "#D6DEE7",
+        "#272B33"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "edge gunmetal",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-17",
+      "name": "Silk Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-17-silk-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-17-silk-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#AD7523",
+        "#F8E4A0",
+        "#B9873C",
+        "#FFF5C8",
+        "#A46C21"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "silk gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-18",
+      "name": "Silk Silver",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-18-silk-silver.svg",
+      "png": "metallic-accents/png/metallic-accents-18-silk-silver.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#6B7683",
+        "#E7EDF3",
+        "#9199A5",
+        "#FFFFFF",
+        "#657180"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "silk silver",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-19",
+      "name": "Silk Rose Gold",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-19-silk-rose-gold.svg",
+      "png": "metallic-accents/png/metallic-accents-19-silk-rose-gold.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#8E4936",
+        "#EAC5A9",
+        "#B3775C",
+        "#F9DCD1",
+        "#8C483D"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "silk rose gold",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "metallic-accents-20",
+      "name": "Silk Gunmetal",
+      "category": "metallic-accents",
+      "svg": "metallic-accents/svg/metallic-accents-20-silk-gunmetal.svg",
+      "png": "metallic-accents/png/metallic-accents-20-silk-gunmetal.png",
+      "viewBox": [
+        0,
+        0,
+        400,
+        160
+      ],
+      "width": 400,
+      "height": 160,
+      "colors": [
+        "#2D3037",
+        "#929AA7",
+        "#4D515B",
+        "#D6DEE7",
+        "#272B33"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "metallic accents",
+        "silk gunmetal",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 307
+    },
+    {
+      "id": "gradient-shapes-01",
+      "name": "Orb 1",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-01-orb-1.svg",
+      "png": "gradient-shapes/png/gradient-shapes-01-orb-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "orb 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-02",
+      "name": "Orb 2",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-02-orb-2.svg",
+      "png": "gradient-shapes/png/gradient-shapes-02-orb-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "orb 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-03",
+      "name": "Orb 3",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-03-orb-3.svg",
+      "png": "gradient-shapes/png/gradient-shapes-03-orb-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "orb 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-04",
+      "name": "Orb 4",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-04-orb-4.svg",
+      "png": "gradient-shapes/png/gradient-shapes-04-orb-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "orb 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-05",
+      "name": "Orb 5",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-05-orb-5.svg",
+      "png": "gradient-shapes/png/gradient-shapes-05-orb-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "orb 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-06",
+      "name": "Soft Square 1",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-06-soft-square-1.svg",
+      "png": "gradient-shapes/png/gradient-shapes-06-soft-square-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "soft square 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-07",
+      "name": "Soft Square 2",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-07-soft-square-2.svg",
+      "png": "gradient-shapes/png/gradient-shapes-07-soft-square-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "soft square 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-08",
+      "name": "Soft Square 3",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-08-soft-square-3.svg",
+      "png": "gradient-shapes/png/gradient-shapes-08-soft-square-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "soft square 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-09",
+      "name": "Soft Square 4",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-09-soft-square-4.svg",
+      "png": "gradient-shapes/png/gradient-shapes-09-soft-square-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "soft square 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-10",
+      "name": "Soft Square 5",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-10-soft-square-5.svg",
+      "png": "gradient-shapes/png/gradient-shapes-10-soft-square-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "soft square 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-11",
+      "name": "Diamond 1",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-11-diamond-1.svg",
+      "png": "gradient-shapes/png/gradient-shapes-11-diamond-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "diamond 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-12",
+      "name": "Diamond 2",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-12-diamond-2.svg",
+      "png": "gradient-shapes/png/gradient-shapes-12-diamond-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "diamond 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-13",
+      "name": "Diamond 3",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-13-diamond-3.svg",
+      "png": "gradient-shapes/png/gradient-shapes-13-diamond-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "diamond 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-14",
+      "name": "Diamond 4",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-14-diamond-4.svg",
+      "png": "gradient-shapes/png/gradient-shapes-14-diamond-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "diamond 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-15",
+      "name": "Diamond 5",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-15-diamond-5.svg",
+      "png": "gradient-shapes/png/gradient-shapes-15-diamond-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "diamond 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-16",
+      "name": "Organic Blob 1",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-16-organic-blob-1.svg",
+      "png": "gradient-shapes/png/gradient-shapes-16-organic-blob-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "organic blob 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-17",
+      "name": "Organic Blob 2",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-17-organic-blob-2.svg",
+      "png": "gradient-shapes/png/gradient-shapes-17-organic-blob-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "organic blob 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-18",
+      "name": "Organic Blob 3",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-18-organic-blob-3.svg",
+      "png": "gradient-shapes/png/gradient-shapes-18-organic-blob-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "organic blob 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-19",
+      "name": "Organic Blob 4",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-19-organic-blob-4.svg",
+      "png": "gradient-shapes/png/gradient-shapes-19-organic-blob-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "organic blob 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-20",
+      "name": "Organic Blob 5",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-20-organic-blob-5.svg",
+      "png": "gradient-shapes/png/gradient-shapes-20-organic-blob-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "organic blob 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-21",
+      "name": "Sculpted Edge 1",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-21-sculpted-edge-1.svg",
+      "png": "gradient-shapes/png/gradient-shapes-21-sculpted-edge-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1A2930",
+        "#008D89",
+        "#92D9CC"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "sculpted edge 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-22",
+      "name": "Sculpted Edge 2",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-22-sculpted-edge-2.svg",
+      "png": "gradient-shapes/png/gradient-shapes-22-sculpted-edge-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#29204A",
+        "#7452BB",
+        "#DCC8F5"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "sculpted edge 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-23",
+      "name": "Sculpted Edge 3",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-23-sculpted-edge-3.svg",
+      "png": "gradient-shapes/png/gradient-shapes-23-sculpted-edge-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#442B27",
+        "#BE7854",
+        "#F4D5BA"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "sculpted edge 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-24",
+      "name": "Sculpted Edge 4",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-24-sculpted-edge-4.svg",
+      "png": "gradient-shapes/png/gradient-shapes-24-sculpted-edge-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#071B34",
+        "#D4AA52",
+        "#FFF0B6"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "sculpted edge 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "gradient-shapes-25",
+      "name": "Sculpted Edge 5",
+      "category": "gradient-shapes",
+      "svg": "gradient-shapes/svg/gradient-shapes-25-sculpted-edge-5.svg",
+      "png": "gradient-shapes/png/gradient-shapes-25-sculpted-edge-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#1D2939",
+        "#E66B38",
+        "#FFD6BD"
+      ],
+      "transparent": true,
+      "editableColors": false,
+      "tags": [
+        "gradient shapes",
+        "sculpted edge 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-01",
+      "name": "Botanical Outline 1",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-01-botanical-outline-1.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-01-botanical-outline-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A9813E"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical outline 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-02",
+      "name": "Botanical Outline 2",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-02-botanical-outline-2.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-02-botanical-outline-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#253850"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical outline 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-03",
+      "name": "Botanical Outline 3",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-03-botanical-outline-3.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-03-botanical-outline-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#516E56"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical outline 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-04",
+      "name": "Botanical Outline 4",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-04-botanical-outline-4.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-04-botanical-outline-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A36365"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical outline 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-05",
+      "name": "Botanical Outline 5",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-05-botanical-outline-5.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-05-botanical-outline-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#3C3442"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical outline 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-06",
+      "name": "Botanical Silhouette 1",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-06-botanical-silhouette-1.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-06-botanical-silhouette-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A9813E"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical silhouette 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-07",
+      "name": "Botanical Silhouette 2",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-07-botanical-silhouette-2.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-07-botanical-silhouette-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#253850"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical silhouette 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-08",
+      "name": "Botanical Silhouette 3",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-08-botanical-silhouette-3.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-08-botanical-silhouette-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#516E56"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical silhouette 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-09",
+      "name": "Botanical Silhouette 4",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-09-botanical-silhouette-4.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-09-botanical-silhouette-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A36365"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical silhouette 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-10",
+      "name": "Botanical Silhouette 5",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-10-botanical-silhouette-5.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-10-botanical-silhouette-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#3C3442"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "botanical silhouette 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-11",
+      "name": "Deco Corner 1",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-11-deco-corner-1.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-11-deco-corner-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A9813E"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "deco corner 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-12",
+      "name": "Deco Corner 2",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-12-deco-corner-2.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-12-deco-corner-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#253850"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "deco corner 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-13",
+      "name": "Deco Corner 3",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-13-deco-corner-3.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-13-deco-corner-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#516E56"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "deco corner 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-14",
+      "name": "Deco Corner 4",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-14-deco-corner-4.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-14-deco-corner-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A36365"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "deco corner 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-15",
+      "name": "Deco Corner 5",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-15-deco-corner-5.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-15-deco-corner-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#3C3442"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "deco corner 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-16",
+      "name": "Scrollwork 1",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-16-scrollwork-1.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-16-scrollwork-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A9813E"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "scrollwork 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-17",
+      "name": "Scrollwork 2",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-17-scrollwork-2.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-17-scrollwork-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#253850"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "scrollwork 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-18",
+      "name": "Scrollwork 3",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-18-scrollwork-3.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-18-scrollwork-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#516E56"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "scrollwork 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-19",
+      "name": "Scrollwork 4",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-19-scrollwork-4.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-19-scrollwork-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A36365"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "scrollwork 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-20",
+      "name": "Scrollwork 5",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-20-scrollwork-5.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-20-scrollwork-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#3C3442"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "scrollwork 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-21",
+      "name": "Rosette 1",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-21-rosette-1.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-21-rosette-1.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A9813E"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "rosette 1",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-22",
+      "name": "Rosette 2",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-22-rosette-2.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-22-rosette-2.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#253850"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "rosette 2",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-23",
+      "name": "Rosette 3",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-23-rosette-3.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-23-rosette-3.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#516E56"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "rosette 3",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-24",
+      "name": "Rosette 4",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-24-rosette-4.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-24-rosette-4.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#A36365"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "rosette 4",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    },
+    {
+      "id": "elegant-ornaments-25",
+      "name": "Rosette 5",
+      "category": "elegant-ornaments",
+      "svg": "elegant-ornaments/svg/elegant-ornaments-25-rosette-5.svg",
+      "png": "elegant-ornaments/png/elegant-ornaments-25-rosette-5.png",
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "colors": [
+        "#3C3442"
+      ],
+      "transparent": true,
+      "editableColors": true,
+      "tags": [
+        "elegant ornaments",
+        "rosette 5",
+        "business card",
+        "design element"
+      ],
+      "pngWidth": 768,
+      "pngHeight": 768
+    }
+  ]
+}

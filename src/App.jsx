@@ -453,6 +453,10 @@ function validateItem(raw, fallbackPageId) {
   if (normalized.type === "icon" && !findIconByName(normalized.iconName)) {
     normalized = { ...normalized, iconName: "Star" };
   }
+  if (normalized.type === "element") {
+    const colorMap = normalized.colorMap && typeof normalized.colorMap === "object" && !Array.isArray(normalized.colorMap) ? normalized.colorMap : null;
+    normalized = { ...getDefaultProps("element"), ...normalized, colorMap };
+  }
   if (normalized.type === "image") {
     // Phase 6 fields, additive/defaulting only (same pattern as the text
     // block below — no schemaVersion bump). Legacy `src` (a pre-Phase-6
@@ -3174,6 +3178,7 @@ export default function App({ editorMode = "workspace", templateSession = null }
     [items, selectedIds]
   );
   const hasGroupedSelection = selectedItems.some((item) => item.type === "group");
+  const selectionIsAllElements = selectedItems.length > 0 && selectedItems.every((item) => item.type === "element");
   const itemsById = useMemo(() => new Map(items.map((it) => [it.id, it])), [items]);
 
   // Grab It's own detection lifecycle/cache/settings/hover state — see
@@ -3703,6 +3708,44 @@ export default function App({ editorMode = "workspace", templateSession = null }
         ...getDefaultProps("icon", iconName),
       },
       "Add icon"
+    );
+  }
+
+  // Places a library design element (Elements panel → Design elements).
+  // `entry` is the panel's catalog entry (or the same fields carried by a
+  // drag payload); only its permanent key, source path, name and natural
+  // size are stored on the item. Always inserted at the artwork's original
+  // aspect ratio, sized to a comfortable fraction of the page and centered
+  // on `centerPosition` (a drop point) or the page center.
+  function addElementItem(entry, centerPosition) {
+    if (!entry?.src || !entry?.key) return;
+    const page = activePageRef.current || activePage;
+    const naturalWidth = Math.max(1, Number(entry.width) || 100);
+    const naturalHeight = Math.max(1, Number(entry.height) || 100);
+    const longest = Math.max(naturalWidth, naturalHeight);
+    const target = Math.min(Math.max(longest, 120), 480, page.width * 0.6, page.height * 0.6);
+    const baseWidth = naturalWidth * (target / longest);
+    const baseHeight = naturalHeight * (target / longest);
+    const k = labelInsertScale(baseWidth, baseHeight);
+    const width = baseWidth * k;
+    const height = baseHeight * k;
+    const center = centerPosition || { x: page.width / 2, y: page.height / 2 };
+    addItem(
+      {
+        type: "element",
+        parentId: null,
+        ...getDefaultProps("element"),
+        elementKey: entry.key,
+        src: entry.src,
+        name: entry.name || "Element",
+        naturalWidth,
+        naturalHeight,
+        x: center.x - width / 2,
+        y: center.y - height / 2,
+        width,
+        height,
+      },
+      `Add ${entry.name || "element"}`
     );
   }
 
@@ -7026,6 +7069,19 @@ export default function App({ editorMode = "workspace", templateSession = null }
       return;
     }
 
+    // A library design element dragged from the Elements panel — dropped
+    // exactly where it was released (as its own object, never into a
+    // frame: elements are vector artwork, not photo content).
+    const elementPayload = event.dataTransfer.getData("application/x-vaycona-element");
+    if (elementPayload) {
+      try {
+        addElementItem(JSON.parse(elementPayload), contentPoint);
+      } catch {
+        // Malformed payload from some other page — ignore.
+      }
+      return;
+    }
+
     // Raw OS file(s) dragged straight from the desktop/Finder — upload
     // each, then place the first on the page (or into a frame if dropped
     // over one).
@@ -8943,7 +8999,11 @@ export default function App({ editorMode = "workspace", templateSession = null }
                   // other type. Images previously defaulted the other way
                   // (locked unless Shift), which read as rigid/inflexible
                   // once actually resizing an upload on the page.
-                  keepRatio={isShiftDown}
+                  // Library design elements are the exception: their
+                  // artwork has an intended proportion, so corner drags
+                  // keep it by default and Shift frees it (side handles
+                  // still stretch one axis on purpose).
+                  keepRatio={selectionIsAllElements ? !isShiftDown : isShiftDown}
                   centeredScaling={isAltDown}
                   rotationSnaps={
                     !precisionPrefs.snapRotation
@@ -9721,6 +9781,7 @@ export default function App({ editorMode = "workspace", templateSession = null }
               onAddFrame={addAndCloseIfCompact(addFrame)}
               onAddChart={addAndCloseIfCompact(addChart)}
               onAddTable={addAndCloseIfCompact(addTable)}
+              onAddElement={addAndCloseIfCompact((entry) => addElementItem(entry))}
             />
           )}
           {activeSidebarSection === "icons" && <IconsPanel onAddIcon={addAndCloseIfCompact(addIcon)} />}

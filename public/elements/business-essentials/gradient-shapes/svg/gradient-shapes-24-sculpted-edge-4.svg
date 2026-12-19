@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#071B34"/><stop offset=".53" stop-color="#D4AA52"/><stop offset="1" stop-color="#FFF0B6"/></linearGradient></defs><path d="M12 12H244V244H12Q130 128 12 12Z" fill="url(#grad)" /></svg>

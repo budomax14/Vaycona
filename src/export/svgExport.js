@@ -12,6 +12,7 @@
 // the generated file can never carry a script or break out of an
 // attribute.
 
+import { buildElementSvg, loadElementSvgText } from "../elements/elementSvg";
 import Konva from "konva";
 import { SHAPE_KINDS } from "../shapeKinds";
 import { LINE_KINDS } from "../lineKinds";
@@ -468,7 +469,28 @@ function renderTableItem(item) {
   return wrapItem(item, inner, { extraDefs: clipDefs });
 }
 
+// Library design elements export as real vectors: the same sanitized,
+// recolored SVG the canvas draws, nested in place with its gradient/clip
+// ids namespaced per item so several elements sharing an id like "grad"
+// can't collide in one document. Flip mirrors inside the item's box.
+let elementExportCounter = 0;
+async function renderElementItem(item) {
+  const width = item.width || 100;
+  const height = item.height || 100;
+  const markup = await loadElementSvgText(item.src);
+  const svg = markup
+    ? buildElementSvg(markup, { colorMap: item.colorMap, width, height, idPrefix: `el${++elementExportCounter}` })
+    : null;
+  if (!svg) return wrapItem(item, `<rect width="${width}" height="${height}" fill="none" stroke="#d1d5db" stroke-dasharray="6,4" />`);
+  const nested = svg.replace(/^<\?xml[^>]*>\s*/, "");
+  const flip = item.flipX || item.flipY
+    ? ` transform="translate(${item.flipX ? width : 0} ${item.flipY ? height : 0}) scale(${item.flipX ? -1 : 1} ${item.flipY ? -1 : 1})"`
+    : "";
+  return wrapItem(item, `<g${flip}>${nested}</g>`);
+}
+
 async function renderItemToSvg(item, { availableAssetIds, renderScale }) {
+  if (item.type === "element") return renderElementItem(item);
   if (item.type === "shape") return renderShapeItem(item, renderScale);
   if (item.type === "line") return renderLineItem(item);
   if (item.type === "icon") return renderIconItem(item);

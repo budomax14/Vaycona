@@ -11,6 +11,7 @@ import { getDefaultProps } from "./objectRegistry";
 import { findIconByName } from "./iconCatalog";
 import { STARTER_PACK_TEMPLATES } from "./starterPackTemplates";
 import { GREETING_CARD_TEMPLATES } from "./print/greetingCardTemplates";
+import { decorateTemplateData } from "./templateDecor";
 
 function page(id, name, width, height, background = "#ffffff") {
   return { id, name, width, height, background };
@@ -277,7 +278,7 @@ function letterDocument() {
 // builtInKey must stay stable across app updates — it's how
 // ensureBuiltInTemplatesSeeded() recognizes "already seeded" without
 // re-inserting duplicates (spec §42).
-export const BUILT_IN_TEMPLATES = [
+const BASE_BUILT_IN_TEMPLATES = [
   { builtInKey: "blank-square", name: "Blank design", category: "personal", tags: ["blank"], data: blankDesign() },
   { builtInKey: "instagram-post", name: "Instagram Post", category: "social", tags: ["social media", "instagram"], data: instagramPost() },
   { builtInKey: "instagram-story", name: "Instagram Story", category: "social", tags: ["social media", "instagram", "story"], data: instagramStory() },
@@ -294,3 +295,11 @@ export const BUILT_IN_TEMPLATES = [
   // (print/greetingCardTemplates.js).
   ...GREETING_CARD_TEMPLATES,
 ];
+
+// Every built-in also carries a theme-matched set of Business Essentials
+// design elements (templateDecor.js) — real, editable `element` objects
+// layered between the template's background shapes and its text.
+export const BUILT_IN_TEMPLATES = BASE_BUILT_IN_TEMPLATES.map((seed) => ({
+  ...seed,
+  data: decorateTemplateData(seed.builtInKey, seed.data),
+}));

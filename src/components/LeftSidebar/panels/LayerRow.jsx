@@ -11,6 +11,7 @@ import {
   MinusSquare,
   MoreHorizontal,
   Shapes,
+  Sparkles,
   Sticker,
   Type,
   Unlock,
@@ -28,6 +29,7 @@ const TYPE_ICONS = {
   icon: Sticker,
   frame: Frame,
   image: ImageIcon,
+  element: Sparkles,
   group: GroupIcon,
 };
 

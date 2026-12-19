@@ -11,6 +11,7 @@ import TextNode from "./nodes/TextNode";
 import ImageNode from "./nodes/ImageNode";
 import ChartNode from "./nodes/ChartNode";
 import TableNode from "./nodes/TableNode";
+import ElementNode from "./nodes/ElementNode";
 import ShapePropertiesBar from "./components/PropertiesToolbar/ShapePropertiesBar";
 import TextPropertiesBar from "./components/PropertiesToolbar/TextPropertiesBar";
 import ImagePropertiesBar from "./components/PropertiesToolbar/ImagePropertiesBar";
@@ -19,6 +20,7 @@ import FramePropertiesBar from "./components/PropertiesToolbar/FramePropertiesBa
 import GroupPropertiesBar from "./components/PropertiesToolbar/GroupPropertiesBar";
 import ChartPropertiesBar from "./components/PropertiesToolbar/ChartPropertiesBar";
 import TablePropertiesBar from "./components/PropertiesToolbar/TablePropertiesBar";
+import ElementPropertiesBar from "./components/PropertiesToolbar/ElementPropertiesBar";
 import { createTableData } from "./tableUtils";
 import { defaultTextEffects } from "./textEffects";
 import { defaultText3D } from "./text3D";
@@ -196,6 +198,30 @@ export const REGISTRY = {
     transforms: { resizable: true, rotatable: true, usesTransformer: true },
   },
 
+  // Reusable library design element (Elements panel → Design elements;
+  // see elements/elementLibrary.js). Stores a permanent `elementKey`
+  // ("<collection>/<asset id>") plus the collection-relative `src` it was
+  // placed from, so a saved design renders without the catalog being
+  // loaded. `colorMap` holds per-paint overrides ("fill:#AABBCC" ->
+  // "#112233"); null means the artwork's original colors.
+  element: {
+    displayName: "Element",
+    renderer: ElementNode,
+    propertiesBar: ElementPropertiesBar,
+    defaultProps: () => ({
+      elementKey: null,
+      src: null,
+      name: "Element",
+      colorMap: null,
+      flipX: false,
+      flipY: false,
+      naturalWidth: null,
+      naturalHeight: null,
+    }),
+    controls: () => ["opacity"],
+    transforms: { resizable: true, rotatable: true, usesTransformer: true },
+  },
+
   frame: {
     displayName: "Frame",
     kinds: FRAME_KINDS,
@@ -303,5 +329,6 @@ export function getDisplayName(item) {
   const entry = getEntry(item);
   const kind = item?.shapeKind ?? item?.lineKind ?? item?.frameKind ?? item?.iconName;
   const kindTable = entry?.kinds;
+  if (item?.type === "element" && item.name) return item.name;
   return kindTable?.[kind]?.label ?? entry?.displayName ?? "Object";
 }
